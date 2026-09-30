@@ -1,0 +1,8 @@
+.env
+/env
+/venv
+bot.session
+bot.session-journal
+database.py
+/_pycach_
+
