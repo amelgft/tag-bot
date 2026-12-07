@@ -1,8 +1,9 @@
 .env
 /env
+.venv/
 /venv
 bot.session
 bot.session-journal
 database.py
-/_pycach_
+/__pycache__
 
