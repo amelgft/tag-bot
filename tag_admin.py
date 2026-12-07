@@ -2,7 +2,7 @@ import utilities
 import asyncio
 from telethon.tl.types import ChannelParticipantsAdmins
 
-async def tagAdmins(message):
+async def tag_admins(message):
     chat_id = message.chat_id
 
     # get admins of group

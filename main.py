@@ -1,7 +1,7 @@
 from telethon import events, functions, types
 from utilities import client
-from tagAll import tagAll
-from tagAdmins import tagAdmins
+from tag_all import tag_all
+from tag_admin import tag_admins
 
 # Get bot suggestions when typing "/"
 async def set_bot_commands():
